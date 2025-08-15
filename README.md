@@ -70,11 +70,6 @@ This project monitors a cylindrical water tank's level, calculates daily usage, 
 
 ---
 
-## Screenshots
-![Tank Level Data](Blynk_data.png)
-![Usage Report](Googlesheet_data.png)
-
----
 
 ## Author
 Developed by **Meharunnisa Shaik**
